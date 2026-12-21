@@ -1,0 +1,28 @@
+# Local credentials and environment settings
+.env
+.env.*
+!.env.example
+!.env.sample
+*.pem
+*.key
+*.p12
+*.pfx
+service-account*.json
+*firebase-adminsdk*.json
+secrets/
+*.log
+.DS_Store
+
+# Python, notebooks and local datasets
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+data/
+datasets/
+*.csv
+*.xlsx
+*.parquet
+*.pkl
+*.joblib
